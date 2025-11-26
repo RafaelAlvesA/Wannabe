@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container-fluid p-3" style="border-radius: 8px">
+      <main class="mt-3">
+        <div class="row flex-nowrap overflow-auto custom-scrollbar g-3" style="height: 92vh">
+          <div class="col-7 col-md-2 list p-0">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">3</p>
+                </div>
+              </div>
+            </div>
+            <div class="card ms-2 me-2 mt-3 draggable" draggable="true">
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-10">
+                    <h3>Task 1</h3>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Urgente">
+                    <p class="important mb-0">!</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-10">
+                    <p class="date m-0">21/10/2025</p>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Actions">
+                    <div class="btn-group" role="group">
+                      <button type="button" class="btn" data-bs-toggle="dropdown" aria-expanded="false">...</button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#taskModal">View</a></li>
+                        <li><a class="dropdown-item" href="#">Remove</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card ms-2 me-2 mt-3 draggable" draggable="true">
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-10">
+                    <h3>Task 1</h3>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Urgente">
+                    <p class="important mb-0">!</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-10">
+                    <p class="date m-0">21/10/2025</p>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Actions">
+                    <div class="btn-group" role="group">
+                      <button type="button" class="btn" data-bs-toggle="dropdown" aria-expanded="false">...</button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#taskModal">View</a></li>
+                        <li><a class="dropdown-item" href="#">Remove</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card ms-2 me-2 mt-3 draggable" draggable="true">
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-10">
+                    <h3>Task 1</h3>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Urgente">
+                    <p class="important mb-0">!</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-10">
+                    <p class="date m-0">21/10/2025</p>
+                  </div>
+                  <div class="col-md-2 text-end" data-bs-toggle="tooltip" data-bs-placement="top" title="Actions">
+                    <div class="btn-group" role="group">
+                      <button type="button" class="btn" data-bs-toggle="dropdown" aria-expanded="false">...</button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Remove</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-7 col-md-2 list p-0 ms-2 archive">
+            <div class="row list-title m-0 p-0">
+              <div class="header-list p-2">
+                <div class="d-flex justify-content-between">
+                  <p class="title m-0">Backlog</p>
+                  <p class="title m-0">0</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div id="accordion">
+          <div class="row mt-2">
+            <!-- Action Bar - Board -->
+            <div class="col">
+              <div class="row">
+                <div class="action-bar-left col-1 p-0 m-0 text-center" id="headingOne" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" role="button">
+                  <i class="action-bar bi bi-grid"></i>
+                </div>
+                <div id="collapseOne" class="col-10 action-bar-right collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingOne" data-bs-parent="#accordion">
+                  <div class="d-flex justify-content-center align-items-center w-100">
+                    <i class="bi bi-app mx-2" onclick="dragTool()"></i>
+                    <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
+                    <i class="bi bi-filter mx-2"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Action Bar - Config -->
+            <div class="col">
+              <div class="row justify-content-end">
+                <div id="collapseTwo" class="col-10 action-bar-left collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingTwo" data-bs-parent="#accordionTwo">
+                  <div class="d-flex justify-content-center align-items-center w-100">
+                    <i class="bi bi-app mx-2" onclick="dragTool()"></i>
+                    <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
+                    <i class="bi bi-filter mx-2"></i>
+                  </div>
+                </div>
+                <div class="action-bar-right col-1 p-0 mr-0 text-center" id="headingTwo" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo" role="button">
+                  <i class="action-bar bi bi-gear"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="formModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Qual a task?</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="">
+              <div class="mb-3">
+                <label for="task_name" class="form-label">Task Name</label>
+                <input type="text" class="form-control" id="task_name" required />
+              </div>
+              <div class="mb-3">
+                <label for="task_description" class="form-label">Task Description</label>
+                <textarea class="form-control" id="task_description" rows="3" required></textarea>
+              </div>
+              <div class="mb-3">
+                <label for="task_duedate" class="form-label">Task Description</label>
+                <input type="date" class="input-group-text" id="task_duedate" />
+              </div>
+              <div class="mb-3">
+                <input class="form-check-input" type="checkbox" value="" id="checkChecked" />
+                <label class="form-check-label" for="checkChecked"> Urgente</label>
+              </div>
+
+              <div class="row">
+                <div class="col-12 text-end">
+                  <button type="submit" class="btn secondary_color text-end" onclick="create_task()">Create</button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="taskModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Task 1</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste voluptates vero, laudantium iusto possimus aliquam. Quia, illo. Iusto delectus sapiente necessitatibus explicabo at.</p>
+            </div>
+            <input type="date" class="input-group-text" value="2025-10-21" />
+          </div>
+          <div class="modal-footer"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="actions.js"></script>
+</html>
