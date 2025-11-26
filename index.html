@@ -163,35 +163,33 @@
       </main>
       <footer>
         <div id="accordion">
-          <div class="row mt-2">
+          <div class="row mt-2 gx-0 position-relative">
             <!-- Action Bar - Board -->
-            <div class="col">
-              <div class="row">
-                <div class="action-bar-left col-1 p-0 m-0 text-center" id="headingOne" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" role="button">
-                  <i class="action-bar bi bi-grid"></i>
-                </div>
-                <div id="collapseOne" class="col-10 action-bar-right collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingOne" data-bs-parent="#accordion">
-                  <div class="d-flex justify-content-center align-items-center w-100">
-                    <i class="bi bi-app mx-2" onclick="dragTool()"></i>
-                    <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
-                    <i class="bi bi-filter mx-2"></i>
-                  </div>
-                </div>
+            <div class="col-auto">
+              <div class="action-bar-left p-0 m-0 text-center" id="headingOne" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" role="button" style="width: 50px">
+                <i class="action-bar bi bi-grid"></i>
               </div>
             </div>
-            <!-- Action Bar - Config -->
-            <div class="col">
-              <div class="row justify-content-end">
-                <div id="collapseTwo" class="col-10 action-bar-left collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingTwo" data-bs-parent="#accordionTwo">
-                  <div class="d-flex justify-content-center align-items-center w-100">
-                    <i class="bi bi-app mx-2" onclick="dragTool()"></i>
-                    <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
-                    <i class="bi bi-filter mx-2"></i>
-                  </div>
-                </div>
-                <div class="action-bar-right col-1 p-0 mr-0 text-center" id="headingTwo" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo" role="button">
-                  <i class="action-bar bi bi-gear"></i>
-                </div>
+
+            <div id="collapseOne" class="col action-bar-right collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingOne" data-bs-parent="#accordion">
+              <div class="d-flex justify-content-center align-items-center h-100">
+                <i class="bi bi-app mx-2" onclick="dragTool()"></i>
+                <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
+                <i class="bi bi-filter mx-2"></i>
+              </div>
+            </div>
+
+            <div id="collapseTwo" class="col action-bar-left collapse-horizontal show overflow-hidden p-0" aria-labelledby="headingTwo" data-bs-parent="#accordion">
+              <div class="d-flex justify-content-center align-items-center h-100">
+                <i class="bi bi-app mx-2" onclick="dragTool()"></i>
+                <i class="bi bi-plus mx-2" data-bs-toggle="modal" data-bs-target="#formModal"></i>
+                <i class="bi bi-filter mx-2"></i>
+              </div>
+            </div>
+
+            <div class="col-auto ms-auto">
+              <div class="action-bar-right p-0 m-0 text-center" id="headingTwo" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo" role="button" style="width: 50px">
+                <i class="action-bar bi bi-gear"></i>
               </div>
             </div>
           </div>
