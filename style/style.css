@@ -16,16 +16,13 @@ body {
   font-family: "montserrat";
 }
 
-i{
-  color: var(--color-white);
-}
-
 .bi{
   font-size: 24px;
 }
+
 .title {
   color: var(--color-white);
-  font-weight: bold;
+  font-weight: normal;
 }
 
 .date{
@@ -44,11 +41,15 @@ h3 {
 }
 
 .action-bar-left {
+  
+  color: var(--color-white) !important;
   background-color: var(--color-black);
   border-radius:  8px 0px 0px 8px;
 }
 
 .action-bar-right {
+
+  color: var(--color-white) !important;
   background-color: var(--color-black);
   border-radius:  0px 8px 8px 0px;
 }
@@ -110,31 +111,25 @@ h3 {
   opacity: 0.5;
 }
 
-  /* animação horizontal mais fluida e real */
-  .collapsing.collapse-horizontal {
-    height: auto;
-    width: 0;
-    overflow: hidden;
-    transition: width 0.8s;
-  }
-
-  /* opcional: suaviza a aparição dos ícones */
-  #collapseOne i {
-    transition: opacity 0.4s ease-in-out, transform 0.8s ease-in-out;
-  }
-
-  #collapseOne.show i {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  #collapseOne.collapsing i {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-
 .select{
   border-color: var(--color-primary);
   background-color: var(--color-blue-lighter);
   border-style: dashed;
+}
+
+.collapse-horizontal {
+  transition: width 0.35s ease, opacity 0.35s ease;
+}
+
+.collapse-horizontal:not(.show) {
+  width: 0 !important;
+  opacity: 0;
+}
+
+.collapse-horizontal.show {
+  opacity: 1;
+}
+
+.collapse-horizontal.collapsing {
+  transition: width 0.35s ease, opacity 0.35s ease;
 }

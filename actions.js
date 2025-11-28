@@ -55,3 +55,24 @@ function dragTool() {
     document.documentElement.style.cursor = "default";
   }
 }
+
+document.addEventListener('DOMContentLoaded', function() {
+  const collapseOne = document.getElementById('collapseOne');
+  const collapseTwo = document.getElementById('collapseTwo');
+
+  if (collapseOne && collapseTwo) {
+    collapseOne.addEventListener('show.bs.collapse', function() {
+      const bsCollapse = bootstrap.Collapse.getInstance(collapseTwo);
+      if (bsCollapse) {
+        bsCollapse.hide();
+      }
+    });
+
+    collapseTwo.addEventListener('show.bs.collapse', function() {
+      const bsCollapse = bootstrap.Collapse.getInstance(collapseOne);
+      if (bsCollapse) {
+        bsCollapse.hide();
+      }
+    });
+  }
+});
