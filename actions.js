@@ -44,18 +44,6 @@ function getDragAfterElement(container, y){
     }, {offset:Number.NEGATIVE_INFINITY}).element
 }
 
-function dragTool() {
-  const hasSelect = Array.from(draggables).some(el => el.classList.contains('select'));
-  if (!hasSelect){
-    draggables.forEach(el => el.classList.add('select'));
-    document.documentElement.style.cursor = "pointer";
-  }
-  else{
-    draggables.forEach(el => el.classList.remove('select'));
-    document.documentElement.style.cursor = "default";
-  }
-}
-
 document.addEventListener('DOMContentLoaded', function() {
   const collapseOne = document.getElementById('collapseOne');
   const collapseTwo = document.getElementById('collapseTwo');

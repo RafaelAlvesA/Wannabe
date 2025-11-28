@@ -170,62 +170,21 @@
         </div>
       </footer>
     </div>
-    <!-- Modal -->
-    <div class="modal fade" id="formModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-      <div class="modal-dialog">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h1 class="modal-title fs-5" id="exampleModalLabel">Qual a task?</h1>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-          </div>
-          <div class="modal-body">
-            <form action="">
-              <div class="mb-3">
-                <label for="task_name" class="form-label">Task Name</label>
-                <input type="text" class="form-control" id="task_name" required />
-              </div>
-              <div class="mb-3">
-                <label for="task_description" class="form-label">Task Description</label>
-                <textarea class="form-control" id="task_description" rows="3" required></textarea>
-              </div>
-              <div class="mb-3">
-                <label for="task_duedate" class="form-label">Task Description</label>
-                <input type="date" class="input-group-text" id="task_duedate" />
-              </div>
-              <div class="mb-3">
-                <input class="form-check-input" type="checkbox" value="" id="checkChecked" />
-                <label class="form-check-label" for="checkChecked"> Urgente</label>
-              </div>
-
-              <div class="row">
-                <div class="col-12 text-end">
-                  <button type="submit" class="btn secondary_color text-end" onclick="create_task()">Create</button>
-                </div>
-              </div>
-            </form>
-          </div>
-          <div class="modal-footer"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="modal fade" id="taskModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-      <div class="modal-dialog">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h1 class="modal-title fs-5" id="exampleModalLabel">Task 1</h1>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-          </div>
-          <div class="modal-body">
-            <div class="mb-3">
-              <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste voluptates vero, laudantium iusto possimus aliquam. Quia, illo. Iusto delectus sapiente necessitatibus explicabo at.</p>
-            </div>
-            <input type="date" class="input-group-text" value="2025-10-21" />
-          </div>
-          <div class="modal-footer"></div>
-        </div>
-      </div>
-    </div>
+    <div id="modals-container_create"></div>
+    <div id="modals-container_view"></div>
   </body>
   <script src="actions.js"></script>
+  <script src="tools.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+  <script>
+    fetch("modals/modal_createCard.html")
+      .then((r) => r.text())
+      .then((html) => (document.getElementById("modals-container_create").innerHTML = html));
+  </script>
+  <script>
+    // Carrega o modal externo
+    fetch("modals/modal_viewCard.html")
+      .then((r) => r.text())
+      .then((html) => (document.getElementById("modals-container_view").innerHTML = html));
+  </script>
 </html>
